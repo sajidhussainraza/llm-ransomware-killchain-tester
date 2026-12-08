@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security issue
+    url: https://github.com/sajidhussainraza/llm-ransomware-killchain-tester/blob/main/SECURITY.md
+    about: Do not open a public issue for a security problem; report it privately by email instead.
+  - name: Question about MITRE ATT&CK
+    url: https://attack.mitre.org/
+    about: The MITRE ATT&CK knowledge base behind the stage-to-technique mapping.
